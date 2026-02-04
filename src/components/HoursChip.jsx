@@ -15,10 +15,9 @@ function HoursChip({ dark = false }) {
       <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-[#F2B705] text-[12px] font-extrabold text-[#1F1F1F] shadow-[0_8px_24px_rgba(0,0,0,0.25)]">
         24
       </span>
-      <span className="font-semibold">يوميًا 12 ظهرًا – 2 صباحًا</span>
+      <span className="font-semibold">يوميًا 9 صباحًا – 5 الفجر</span>
     </div>
   );
 }
 
 export default HoursChip;
-

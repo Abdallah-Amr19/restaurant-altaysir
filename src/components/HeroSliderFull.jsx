@@ -85,7 +85,7 @@ function HeroSliderFull() {
               <span className="font-semibold">سوري • كريب • وجبات غربية</span>
               <span className="h-[1px] w-5 rounded-full bg-white/25" />
               <span className="text-[10px] text-[#E0D7C0]">
-                مناسب للسهرات حتى ٢ صباحًا
+                مناسب للسهرات حتى 5 الفجر
               </span>
             </div>
 

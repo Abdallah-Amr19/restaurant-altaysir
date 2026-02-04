@@ -39,7 +39,7 @@ function MapCard() {
       <div className="relative flex-1 overflow-hidden">
         <iframe
           title="موقع مطعم التيسير على الخريطة"
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3453.1293195541!2d31.334!3d30.059!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAzJzMyLjQiTiAzMcKwMjAnMDIuNCJF!5e0!3m2!1sar!2seg!4v1700000000000"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3537.3069432595644!2d30.814343299999994!3d27.5529829!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1444df002e4f6b8d%3A0xa0d65500a9d6d9ee!2z2YXYt9i52YUg2YXYp9mD2YjZhNin2Kog2KfZhNiq2YrYs9mK2LE!5e0!3m2!1sar!2ssa!4v1770201652538!5m2!1sar!2ssa"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           className="h-full w-full border-0"
